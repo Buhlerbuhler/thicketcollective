@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Collective Art Site</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="layout">
+
+    <!-- LEFT: SITE TITLE + ARTIST LIST -->
+    <aside class="left-panel">
+      <header class="site-header">
+        <div class="site-title-block">
+          <h1 class="site-title">THICKET</h1>
+          <h1 class="site-title site-title-split">COLLECTIVE</h1>
+        </div>
+
+        <p class="site-subtitle mono">
+          poems, sound, images, collage  
+          a small, shifting group of people making things
+        </p>
+      </header>
+
+      <section class="artist-list">
+        <h2 class="artists-label mono">artists</h2>
+        <ul id="artist-nav">
+          <!-- populated by JS -->
+        </ul>
+      </section>
+    </aside>
+
+    <!-- RIGHT: ACTIVE ARTIST CONTENT -->
+    <main class="right-panel">
+      <nav class="top-nav mono">
+        <span>home</span>
+        <span>about</span>
+        <span>contact</span>
+      </nav>
+
+      <section id="artist-content">
+        <!-- populated by JS -->
+      </section>
+    </main>
+
+  </div>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
