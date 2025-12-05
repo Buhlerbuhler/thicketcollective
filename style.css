@@ -1,0 +1,230 @@
+/* BASIC */
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  background: #e4e3df;
+  color: #111;
+  padding: 32px;
+}
+
+.mono {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
+}
+
+/* GRID LAYOUT */
+
+.layout {
+  display: grid;
+  grid-template-columns: minmax(230px, 320px) minmax(0, 1fr);
+  gap: 40px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* LEFT PANEL */
+
+.left-panel {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  gap: 48px; /* adjust spacing between title block and artists */
+}
+
+
+.site-title-block {
+  line-height: 0.9;
+  margin-bottom: 16px;
+}
+
+.site-title {
+  font-size: 44px;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+
+.site-title-split {
+  margin-left: 0px;
+}
+
+.site-subtitle {
+  font-size: 12px;
+  line-height: 1.4;
+  margin-top: 16px;
+}
+
+.artist-list {
+  margin-top: 40px;
+}
+
+.artists-label {
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: 0.2em;
+  margin-bottom: 10px;
+}
+
+#artist-nav {
+  list-style: none;
+}
+
+#artist-nav li {
+  margin-bottom: 6px;
+}
+
+#artist-nav button {
+  border: none;
+  background: none;
+  padding: 0;
+  cursor: pointer;
+  font: inherit;
+  text-align: left;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  font-size: 12px;
+}
+
+#artist-nav button.active {
+  text-decoration: underline;
+}
+
+/* RIGHT PANEL */
+
+.right-panel {
+  border-left: 1px solid #111;
+  padding-left: 32px;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.top-nav {
+  display: flex;
+  gap: 16px;
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: 0.18em;
+}
+
+.top-nav span {
+  cursor: default;
+}
+
+#artist-content {
+  margin-top: 16px;
+}
+
+/* ARTIST CONTENT */
+
+.artist-meta {
+  margin-bottom: 24px;
+}
+
+.artist-name {
+  font-size: 26px;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+.artist-role {
+  font-size: 12px;
+  margin-top: 4px;
+}
+
+.artist-bio {
+  font-size: 13px;
+  margin-top: 10px;
+  max-width: 420px;
+  line-height: 1.4;
+}
+
+/* WORKS LIST */
+
+.work-list {
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+  margin-top: 10px;
+}
+
+.work {
+  border-top: 1px solid #111;
+  padding-top: 14px;
+}
+
+.work-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  margin-bottom: 6px;
+}
+
+.work-title {
+  font-size: 16px;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+}
+
+.work-meta {
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: 0.16em;
+}
+
+.work-type {
+  font-size: 11px;
+  margin-bottom: 4px;
+}
+
+.work-body {
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+/* Poems styled as block text */
+
+.work-body.poem {
+  white-space: pre-wrap;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
+  font-size: 12px;
+}
+
+/* Images */
+
+.work-body img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+/* Audio */
+
+.work-body audio {
+  width: 100%;
+  margin-top: 6px;
+}
+
+/* Small screens */
+
+@media (max-width: 800px) {
+  body {
+    padding: 20px;
+  }
+
+  .layout {
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
+
+  .right-panel {
+    border-left: none;
+    border-top: 1px solid #111;
+    padding-left: 0;
+    padding-top: 24px;
+  }
+}
